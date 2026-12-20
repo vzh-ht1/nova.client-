@@ -1,0 +1,2 @@
+# nova.client-
+need .jar
