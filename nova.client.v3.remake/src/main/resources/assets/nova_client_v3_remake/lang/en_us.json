@@ -1,0 +1,5 @@
+{
+  "key.nova.mode": "Toggle Visual / Hack mode",
+  "key.nova.gui": "Open module GUI",
+  "category.nova": "nova.client.v3.remake"
+}

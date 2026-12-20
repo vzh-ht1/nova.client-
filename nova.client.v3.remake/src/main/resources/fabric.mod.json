@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "nova_client_v3_remake",
+  "version": "${version}",
+  "name": "nova.client.v3.remake",
+  "description": "nova.client.v3.remake - modular client with a Visual mode and a Hack mode.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.hackclient.HackClient"]
+  },
+  "mixins": ["hackclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
